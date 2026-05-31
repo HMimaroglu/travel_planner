@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Search Results - Travel Planner{% endblock %}
+
+{% block content %}
+<div class="results-page">
+    <h2>Travel Search Results</h2>
+    <p>Your search results will appear here after using the search form.</p>
+    
+    <div class="actions">
+        <a href="{{ url_for('index') }}" class="btn">New Search</a>
+    </div>
+    
+    <div class="tips">
+        <h3>Travel Tips</h3>
+        <ul>
+            <li>Book flights 2-3 weeks in advance for domestic travel</li>
+            <li>Consider traveling mid-week for better prices</li>
+            <li>Compare all transportation modes for the best deal</li>
+            <li>Check for student or senior discounts</li>
+            <li>Consider the total travel time, not just price</li>
+        </ul>
+    </div>
+    
+    <div class="features">
+        <h3>What We Compare</h3>
+        <div class="feature-grid">
+            <div class="feature">
+                <h4>✈️ Flights</h4>
+                <p>Compare airlines, prices, and schedules</p>
+            </div>
+            <div class="feature">
+                <h4>🚂 Trains</h4>
+                <p>Find rail options with amenities</p>
+            </div>
+            <div class="feature">
+                <h4>🚌 Buses</h4>
+                <p>Budget-friendly intercity travel</p>
+            </div>
+            <div class="feature">
+                <h4>⛴️ Ferries</h4>
+                <p>Scenic water transportation</p>
+            </div>
+            <div class="feature">
+                <h4>🚗 Driving</h4>
+                <p>Calculate fuel, tolls, and parking</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

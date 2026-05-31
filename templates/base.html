@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Travel Planner{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1><a href="{{ url_for('index') }}">Travel Planner</a></h1>
+            <div class="nav-links">
+                <a href="{{ url_for('index') }}">Search</a>
+                <a href="{{ url_for('results') }}">Results</a>
+            </div>
+        </div>
+    </nav>
+    
+    <main class="main-content">
+        {% block content %}{% endblock %}
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Travel Planner - Demo Application</p>
+        </div>
+    </footer>
+    
+    <script>
+        {% block scripts %}{% endblock %}
+    </script>
+</body>
+</html>
